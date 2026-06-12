@@ -15,7 +15,7 @@ port = 8888
 publish = "/opt/build/repo/dist/client"
 publishOrigin = "config"
 commandOrigin = "config"
-command = "vite build"
+command = "npm run build"
 
   [build.environment]
 
